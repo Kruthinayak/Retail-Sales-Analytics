@@ -336,6 +336,13 @@ During this project, I gained practical experience in:
 - End-to-end analytics workflow
 - GitHub project documentation
 
+  ## Business Questions Answered
+
+- Which product category generated the highest revenue?
+- Which month had the highest sales?
+- Which customer age group spent the most?
+- Which gender contributed more revenue?
+
 # 📈 Future Improvements
 
 - Add predictive analytics
